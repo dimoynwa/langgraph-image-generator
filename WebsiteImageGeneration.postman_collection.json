@@ -1,0 +1,202 @@
+{
+	"info": {
+		"_postman_id": "7ca8b32d-7f2e-4873-9bf5-73f31421dd52",
+		"name": "WebsiteImageGeneration",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "1322011"
+	},
+	"item": [
+		{
+			"name": "http://localhost:8000/session",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"website_description\": \"a website specializing in football news and results\",\n    \"number_of_images\": 3\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/session",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"session"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "success",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"website_description\": \"a website specializing in football news and results\",\n    \"number_of_images\": 3\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8000/session",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8000",
+							"path": [
+								"session"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "date",
+							"value": "Sun, 05 Oct 2025 15:00:52 GMT"
+						},
+						{
+							"key": "server",
+							"value": "uvicorn"
+						},
+						{
+							"key": "content-length",
+							"value": "117"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"session_id\": \"50a35992-0304-4f7a-aea2-e5a3de7d2001\",\n    \"number_of_images\": 3,\n    \"images\": [\n        \"hero\",\n        \"about_us\",\n        \"latest_news\"\n    ]\n}"
+				}
+			]
+		},
+		{
+			"name": "http://localhost:8000/generate-image",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"website_description\": \"a website specializing in football news and results\",\n    \"section\": \"panoramic website hero\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/generate-image",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"generate-image"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8000/session/5fbde352-e322-494d-9e7d-b1e7c0f9e957",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8000/session/5fbde352-e322-494d-9e7d-b1e7c0f9e957",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"session",
+						"5fbde352-e322-494d-9e7d-b1e7c0f9e957"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "http://localhost:8000/session/5fbde352-e322-494d-9e7d-b1e7c0f9e957",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8000/session/5fbde352-e322-494d-9e7d-b1e7c0f9e957",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8000",
+							"path": [
+								"session",
+								"5fbde352-e322-494d-9e7d-b1e7c0f9e957"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "date",
+							"value": "Sat, 04 Oct 2025 19:55:05 GMT"
+						},
+						{
+							"key": "server",
+							"value": "uvicorn"
+						},
+						{
+							"key": "content-length",
+							"value": "131"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"session_id\": \"5fbde352-e322-494d-9e7d-b1e7c0f9e957\",\n    \"number_of_images\": 4,\n    \"images\": [\n        \"live_scores\",\n        \"hero\",\n        \"latest_news\",\n        \"about_us\"\n    ]\n}"
+				}
+			]
+		},
+		{
+			"name": "http://localhost:8000/session/5fbde352-e322-494d-9e7d-b1e7c0f9e957/files/hero",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8000/session/5fbde352-e322-494d-9e7d-b1e7c0f9e957/files/hero",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"session",
+						"5fbde352-e322-494d-9e7d-b1e7c0f9e957",
+						"files",
+						"hero"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
